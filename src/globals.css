@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --foreground-muted: oklch(51.028% 0 271.152);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: hsl(210 19.5% 96.9%);
+  --secondary-foreground: hsl(0, 0%, 9%);
+  --accent: hsl(220 14.3% 95.9%);
+  --accent-foreground: hsl(0, 0%, 9%);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --tertiary: oklch(0.62 0.19 260);
+  --tertiary-foreground: oklch(1 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.95 0 12);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --radius: 0.65rem;
+}
+
+.dark {
+  --background: hsl(240, 6%, 6%);
+  --foreground: hsl(0, 0%, 98%);
+  --foreground-muted: hsl(0, 0%, 54%);
+  --card: hsl(240, 6%, 6%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --popover: hsl(240, 6%, 6%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --primary: oklch(0.38 0.14 266);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(0, 0%, 15%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 5%, 20%);
+  --muted-foreground: hsl(0, 0%, 63%);
+  --accent: hsl(240, 5%, 8%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --tertiary: hsl(217.2 91.2% 59.8%);
+  --tertiary-foreground: oklch(1 0 0);
+  --destructive: hsl(359, 100%, 70%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-foreground: var(--tertiary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --text-2xs: 0.71rem;
+  --text-3xs: 0.65rem;
+  --text-4xs: 0.59rem;
+  --radius-xs: calc(var(--radius) - 8px);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", Helvetica, sans-serif;
+}

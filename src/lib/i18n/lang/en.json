@@ -1,0 +1,24 @@
+{
+  "validation": {
+    "required": "This field is required",
+    "invalid_email": "Please enter a valid email address",
+    "invalid_password": "Password must be at least 8 characters long",
+    "invalid_name": "Name  must be at least 3 characters long"
+  },
+
+  "messages": {
+    "loading": {
+      "title": "Please wait...",
+      "message": "We are organizing some things for you"
+    },
+    "error": "We are sorry, something went wrong, please try again later",
+    "no-params": "Ops, this need some params to work properly",
+    "image-type": "Looks like that’s not an image we can use. Please upload a valid one so we can work with it.",
+    "image-size": "Your image needs to be under 5MB to keep things smooth and speedy."
+  },
+
+  "home": {
+    "title": "Welcome to DALE",
+    "subtitle": "We are happy to have use our boilerplate."
+  }
+}
