@@ -16,9 +16,23 @@
     "image-type": "Looks like that’s not an image we can use. Please upload a valid one so we can work with it.",
     "image-size": "Your image needs to be under 5MB to keep things smooth and speedy."
   },
+  "lang": {
+    "en": {
+      "locale": "en",
+      "description": "Translate to english language (US)"
+    },
+    "es": {
+      "locale": "es",
+      "description": "Translate to spanish language (ES)"
+    }
+  },
 
   "home": {
     "title": "Welcome to DALE",
     "subtitle": "We are happy to have use our boilerplate."
+  },
+  "get-started": {
+    "title": "Register to get started",
+    "subtitle": "Sign up to get started with Oauth and start using the app"
   }
 }

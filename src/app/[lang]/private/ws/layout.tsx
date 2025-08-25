@@ -1,11 +1,13 @@
 import { redirect } from "next/navigation";
+import { getPublicRoute } from "@/config/routes";
 import { getAuthSession } from "@/modules/auth/helpers";
 import { Aside, Navbar, Menu } from "@/modules/private/components";
 
 export default async function Layout({ children }: Children) {
   const session = await getAuthSession();
+  const redirectTo = getPublicRoute("GET_STARTED");
 
-  if (!session) redirect("/");
+  if (!session) redirect(redirectTo);
 
   return (
     <div className="grid h-dvh grid-cols-[auto_1fr] grid-rows-[auto_1fr] overflow-auto">

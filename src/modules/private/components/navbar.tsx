@@ -1,4 +1,4 @@
-import { Logo, Icon } from "@/shared/components";
+import { Logo, ThemeToggle, LangToggle } from "@/shared/components";
 
 export const Navbar = () => {
   return (
@@ -6,8 +6,8 @@ export const Navbar = () => {
       <Logo />
 
       <nav className="flex size-full flex-row items-center justify-end gap-4">
-        <Icon name="translate" />
-        <Icon name="moon" />
+        <LangToggle />
+        <ThemeToggle />
       </nav>
     </header>
   );
